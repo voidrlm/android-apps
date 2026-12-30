@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.png" width="112" alt="Keynook icon">
+<img src="icon.svg" width="112" alt="Keynook icon">
 
 # Keynook
 

@@ -16,7 +16,7 @@ Places, transit with live times, and turn by turn guidance on OpenStreetMap.<br>
 <img src="maps/guidance.webp" width="260" alt="Maps guiding: turn right in 200 feet">
 </td>
 <td width="50%" valign="top" align="center">
-<img src="keynook/icon.png" width="88" alt="Keynook icon"><br>
+<img src="keynook/icon.svg" width="88" alt="Keynook icon"><br>
 <b>Keynook</b><br>
 A keyboard with swipe typing that has no way to the internet.<br><br>
 <a href="https://github.com/voidrlm/android-apps/releases/download/keyboard/keyboard-release.apk"><b>Download</b></a> · <a href="keynook/README.md">More about Keynook</a><br><br>
