@@ -1,74 +1,38 @@
 <div align="center">
 
-<img src="maps/icon.png" width="112" alt="Maps icon">
+# Android apps
 
-# Maps for Android
-
-**Find a place, get there by car, on foot, by bike or by transit. No account, no key, no ads.**
-
-![Android 9+](https://img.shields.io/badge/Android-9%2B-3ddc84)
-![Kotlin + Compose](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7f52ff)
-![OpenStreetMap](https://img.shields.io/badge/map-OpenStreetMap-7ebc6f)
-
-### [Download Maps](https://github.com/voidrlm/android-apps/releases/download/maps/maps-release.apk)
-
-[What it does](#what-it-does) · [Install](#install) · [Update](#update) · [Privacy](#privacy) · [Where it all comes from](#where-it-all-comes-from)
-
-<img src="maps/map.webp" width="250" alt="The map in 3D with buildings, restaurants and theatres around the blue dot">
-&nbsp;
-<img src="maps/transit.webp" width="250" alt="Transit trips from Boylston to Kendall/MIT, the shortest one first">
-&nbsp;
-<img src="maps/guidance.webp" width="250" alt="Turn by turn guidance: a right turn in 200 feet, the speed limit and the traffic lights ahead">
+**A map and a keyboard for Android. No account, no ads, no tracking.**
 
 </div>
 
-## What it does
-
-- **Search** places, stations and addresses, with suggestions while you type.
-- **Transit** with live times where the operator shares them. The shortest trip leaving soon is on top. Trips no one
-  would take, such as riding to the end of the line and back to save a change, are left out.
-- **Follow a trip**: when to leave, where to get off, how many stops are left, and a word when your stop is next. It
-  goes by where you are, so it keeps up when you are early and ends when you arrive.
-- **Turn by turn** by car, on foot or by bike, spoken aloud: lanes, exits, speed limits, traffic lights and stop
-  signs on the way, and a new route when you leave the old one.
-- **Departures** around you or around any stop.
-- **A map that stands up**: buildings at their heights, signs and lights, light and dark with your phone.
-- **Widget** for the Home Screen, with your stops or the trip you are on.
-
 <table>
 <tr>
-<td width="33%" valign="top"><img src="maps/trip.webp" alt="A trip opened: the C tram to Park Street, then the Red Line"><br><sub>A trip, stretch by stretch.</sub></td>
-<td width="33%" valign="top"><img src="maps/drive.webp" alt="Driving routes with their times and distances"><br><sub>Routes by car, with the other ways.</sub></td>
-<td width="33%" valign="top"><img src="maps/notification.webp" alt="The live notification: turn right onto Tremont Street in 200 feet"><br><sub>The live notification, so you don't need the app open.</sub></td>
+<td width="50%" valign="top" align="center">
+<img src="maps/icon.png" width="88" alt="Maps icon"><br>
+<b>Maps</b><br>
+Places, transit with live times, and turn by turn guidance on OpenStreetMap.<br><br>
+<a href="https://github.com/voidrlm/android-apps/releases/download/maps/maps-release.apk"><b>Download</b></a> · <a href="maps/README.md">More about Maps</a><br><br>
+<img src="maps/guidance.webp" width="260" alt="Maps guiding: turn right in 200 feet">
+</td>
+<td width="50%" valign="top" align="center">
+<img src="keynook/icon.png" width="88" alt="Keynook icon"><br>
+<b>Keynook</b><br>
+A keyboard with swipe typing that has no way to the internet.<br><br>
+<a href="https://github.com/voidrlm/android-apps/releases/download/keyboard/keyboard-release.apk"><b>Download</b></a> · <a href="keynook/README.md">More about Keynook</a><br><br>
+<img src="keynook/swipe.webp" width="260" alt="Keynook: the word restaurant being swiped across the keys">
+</td>
 </tr>
 </table>
 
 ## Install
 
-1. On your phone, open the [download](https://github.com/voidrlm/android-apps/releases/download/maps/maps-release.apk).
-2. Open the file. If Android stops you, allow your browser to install apps and go back.
-3. Press Install.
+Open a download on your phone, then open the file and press Install. If Android stops you, allow your browser to
+install apps and go back. Both apps update from their own settings.
 
-It needs Android 9 or later on a 64-bit ARM phone, which nearly every phone is. It is not on Google Play.
+| | Needs | Size |
+|---|---|---|
+| Maps | Android 9 or later, 64-bit ARM | 15 MB |
+| Keynook | Android 13 or later | 3 MB |
 
-## Update
-
-Open the menu beside the search field and press **Update Maps**. Maps looks for a newer version, downloads it and lets
-Android ask you before it goes in. Your places and settings stay.
-
-## Privacy
-
-Your places, settings and searches stay on the phone. There is no account and no tracking. To answer you, Maps sends
-what you search for, or the two ends of your route, to the open services below, without a name or an id.
-
-## Where it all comes from
-
-- Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, drawn by [OpenFreeMap](https://openfreemap.org)
-  with [MapLibre](https://maplibre.org)
-- Search: [Photon](https://photon.komoot.io), [Nominatim](https://nominatim.org) and the US Census geocoder
-- Transit: [Transitous](https://transitous.org), run by volunteers
-- Routes: [Valhalla](https://valhalla.github.io/valhalla/) on the servers of [FOSSGIS](https://www.fossgis.de)
-
-Driving times are for a clear road, as there is no live traffic. Check transit times before you rely on them.
-
-<sub>This repository holds the app to download, not its source code.</sub>
+<sub>This repository holds the apps to download, not their source code. They are not on Google Play.</sub>
