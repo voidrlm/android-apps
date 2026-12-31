@@ -28,7 +28,7 @@ A keyboard with swipe typing that has no way to the internet.<br><br>
 ## More apps
 
 <table>
-<tr><td width="72"><img src="icons/asknook.svg" width="48" alt="Asknook icon"></td><td><b>Asknook</b><br>Ask an AI that runs on the phone itself, with words or pictures. It works offline once its model (2.5 GB) is downloaded in the app. Best with 8 GB of memory or more.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/asknook/asknook-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/asknook.svg" width="48" alt="Nook icon"></td><td><b>Nook</b><br>Ask an AI that runs on the phone itself, with words, pictures or your voice. It works offline once its model (2.5 GB) is downloaded in the app, and can be the phone’s assistant: say “Hey Nook”. Best with 8 GB of memory or more.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/asknook/asknook-release.apk"><b>Download</b></a></td></tr>
 <tr><td width="72"><img src="icons/isai.png" width="48" alt="Isai icon"></td><td><b>Isai</b><br>A music player for the songs on your phone, with lyrics.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/isai/isai-release.apk"><b>Download</b></a></td></tr>
 <tr><td width="72"><img src="icons/weather.png" width="48" alt="Weather icon"></td><td><b>Weather</b><br>Your places as small living cities, with the forecast a press away. US storm warnings.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/weather/weather-release.apk"><b>Download</b></a></td></tr>
 <tr><td width="72"><img src="icons/mailnook.png" width="48" alt="Mailnook icon"></td><td><b>Mailnook</b><br>Mail for Microsoft, Google and IMAP accounts. Copies sign-in codes with one press.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/mailnook/mailnook-release.apk"><b>Download</b></a></td></tr>
@@ -52,7 +52,7 @@ offers it; you can also press **Update** in its menu or settings. Keynook opens 
 |---|---|---|
 | Maps | Android 9 or later, 64-bit ARM | 15 MB |
 | Keynook | Android 13 or later | 3 MB |
-| Asknook | Android 9 or later, 64-bit ARM | 27 MB, and 2.5 GB for the model |
+| Nook | Android 9 or later, 64-bit ARM (as the assistant: Android 12) | 60 MB, and 2.5 GB for the model |
 | All the others | Android 9 or later | 2 to 5 MB |
 
 <sub>This repository holds the apps to download, not their source code. They are not on Google Play.</sub>
