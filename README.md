@@ -46,7 +46,7 @@ Your places as small living cities, with the forecast a press away. US storm war
 <td width="33%" valign="top" align="center">
 <img src="icons/mailnook.png" width="64" alt="Mailnook icon"><br>
 <b>Mailnook</b><br>
-Mail for Microsoft, Google and IMAP accounts. Copies sign-in codes with one press.<br><br>
+Mail for Microsoft, Google and IMAP accounts. Copies sign-in codes with one press, and writes with you once Nook has a model.<br><br>
 <a href="https://github.com/voidrlm/android-apps/releases/download/mailnook/mailnook-release.apk"><b>Download</b></a><br><br>
 <img src="looks/mailnook.webp" width="220" alt="A letter in Mailnook, in the light of who wrote it">
 </td>
@@ -62,9 +62,9 @@ The calendars already on your phone, a month on one page.<br><br>
 <td width="33%" valign="top" align="center">
 <img src="icons/asknook.png" width="64" alt="Nook icon"><br>
 <b>Nook</b><br>
-Ask an AI that runs on the phone itself, with words, pictures or your voice. It works offline once its model (2.5 GB) is downloaded in the app, and can be the phone’s assistant: say “Hey Nook”. Best with 8 GB of memory or more.<br><br>
+The AI for the other apps. Download a model once (1 to 3.5 GB) and Mailnook writes with it, on the phone itself.<br><br>
 <a href="https://github.com/voidrlm/android-apps/releases/download/asknook/asknook-release.apk"><b>Download</b></a><br><br>
-<img src="looks/asknook.webp" width="220" alt="Nook asking: what’s on your mind?">
+<img src="looks/asknook.webp" width="220" alt="Nook: the models, the small one in use">
 </td>
 <td width="33%" valign="top" align="center">
 <img src="icons/home.png" width="64" alt="Home icon"><br>
@@ -126,7 +126,7 @@ offers it; you can also press **Update** in its menu or settings. Keynook opens 
 |---|---|---|
 | Maps | Android 9 or later, 64-bit ARM | 15 MB |
 | Keynook | Android 13 or later | 4 MB |
-| Nook | Android 9 or later, 64-bit ARM (as the assistant: Android 12) | 60 MB, and 2.5 GB for the model |
+| Nook | Android 9 or later, 64-bit ARM, 6 GB of memory | 27 MB, and 1 GB or more for a model |
 | All the others | Android 9 or later | 3 to 4 MB |
 
 <sub>This repository holds the apps to download, not their source code. They are not on Google Play.</sub>
