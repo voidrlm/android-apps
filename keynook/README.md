@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.svg" width="112" alt="Keynook icon">
+<img src="icon.png" width="112" alt="Keynook icon">
 
 # Keynook
 
@@ -11,7 +11,7 @@
 
 ### [Download Keynook](https://github.com/voidrlm/android-apps/releases/download/keyboard/keyboard-release.apk)
 
-<img src="swipe.webp" width="250" alt="The word restaurant being swiped across the keys, with the guess above them">
+<img src="swipe.webp" width="250" alt="The word weather being swiped across the keys, with the guess above them">
 &nbsp;
 <img src="emoji.webp" width="250" alt="The emoji page">
 &nbsp;
@@ -29,7 +29,7 @@
 - **Hold the space bar** and the keyboard becomes a trackpad for the cursor.
 - **Shortcuts**: type `omw`, get "On my way!".
 - **Emoji**, accents on a held key, a number row, a one-handed layout and the height you like.
-- **Your phone's colours**, light and dark.
+- **Flat and plain**, in your phone's colours, light and dark. The letter that pops up over a key can be switched off.
 
 English only for now.
 
@@ -46,7 +46,7 @@ from passwords or private fields. The words you choose to keep are sealed on the
 
 ## Update
 
-Press **Update Keynook** in its settings. Your browser downloads the newest version, because Keynook itself has no
+Press **Update** in its settings. Your browser downloads the newest version, because Keynook itself has no
 internet. Open the file and press Update.
 
 ## Thanks

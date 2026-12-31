@@ -14,11 +14,11 @@
 
 [What it does](#what-it-does) · [Install](#install) · [Update](#update) · [Privacy](#privacy) · [Where it all comes from](#where-it-all-comes-from)
 
-<img src="map.webp" width="250" alt="The map in 3D with buildings, restaurants and theatres around the blue dot">
+<img src="map.webp" width="250" alt="The map in 3D with buildings, signs and theatres around the blue dot">
 &nbsp;
 <img src="transit.webp" width="250" alt="Transit trips from Boylston to Kendall/MIT, the shortest one first">
 &nbsp;
-<img src="guidance.webp" width="250" alt="Turn by turn guidance: a right turn in 200 feet, the speed limit and the traffic lights ahead">
+<img src="guidance.webp" width="250" alt="Turn by turn guidance: keep left in 550 feet, the speed limit and the traffic lights ahead">
 
 </div>
 
@@ -40,7 +40,7 @@
 <tr>
 <td width="33%" valign="top"><img src="trip.webp" alt="A trip opened: the C tram to Park Street, then the Red Line"><br><sub>A trip, stretch by stretch.</sub></td>
 <td width="33%" valign="top"><img src="drive.webp" alt="Driving routes with their times and distances"><br><sub>Routes by car, with the other ways.</sub></td>
-<td width="33%" valign="top"><img src="notification.webp" alt="The live notification: turn right onto Tremont Street in 200 feet"><br><sub>The live notification, so you don't need the app open.</sub></td>
+<td width="33%" valign="top"><img src="notification.webp" alt="The live notification: keep left to take Charles Street in 550 feet"><br><sub>The live notification, so you don't need the app open.</sub></td>
 </tr>
 </table>
 
@@ -54,7 +54,7 @@ It needs Android 9 or later on a 64-bit ARM phone, which nearly every phone is. 
 
 ## Update
 
-Open the menu beside the search field and press **Update Maps**. Maps looks for a newer version, downloads it and lets
+Pull the search panel up, open the menu beside the search field and look for the update line. Maps looks for a newer version, downloads it and lets
 Android ask you before it goes in. Your places and settings stay.
 
 ## Privacy
