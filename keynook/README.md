@@ -7,7 +7,7 @@
 **A keyboard for Android that keeps what you type on your phone.**
 
 ![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)
-![Permissions: none](https://img.shields.io/badge/permissions-none-b5376f)
+![Permissions: microphone, only to speak](https://img.shields.io/badge/permissions-microphone%2C_only_to_speak-b5376f)
 
 ### [Download Keynook](https://github.com/voidrlm/android-apps/releases/download/keyboard/keyboard-release.apk)
 
@@ -23,6 +23,7 @@
 
 - **Swipe typing**: slide from letter to letter without lifting your finger. The guess shows above the keys while you
   draw, and backspace right after takes the whole word back.
+- **Speak** instead of typing: press the microphone above the keys.
 - **Three words over the keys**: what you may mean and what may come next.
 - **Corrects as you type**. Backspace right after gives you your own word back.
 - **Hold the space bar** and the keyboard becomes a trackpad for the cursor.
@@ -34,7 +35,7 @@ English only for now.
 
 ## Private by design
 
-Keynook asks for no permission at all, not even the internet, so it can't send anything anywhere. Nothing is learned
+Keynook has no internet permission, so it can't send anything anywhere. The one permission it asks for is the microphone, the first time you press Speak; your voice goes to the phone's own speech service. Nothing is learned
 from passwords or private fields. The words you choose to keep are sealed on the phone, and you can erase them.
 
 ## Install
