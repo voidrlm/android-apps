@@ -2,7 +2,7 @@
 
 # Android apps
 
-**A map and a keyboard for Android. No account, no ads, no tracking.**
+**A map, a keyboard and eleven more for Android. No ads, no tracking.**
 
 </div>
 
@@ -25,14 +25,32 @@ A keyboard with swipe typing that has no way to the internet.<br><br>
 </tr>
 </table>
 
+## More apps
+
+<table>
+<tr><td width="72"><img src="icons/isai.png" width="48" alt="Isai icon"></td><td><b>Isai</b><br>A music player for the songs on your phone, with lyrics.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/isai/isai-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/weather.png" width="48" alt="Weather icon"></td><td><b>Weather</b><br>Your places as small living cities, with the forecast a press away. US storm warnings.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/weather/weather-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/mailnook.png" width="48" alt="Mailnook icon"></td><td><b>Mailnook</b><br>Mail for Microsoft, Google and IMAP accounts. Copies sign-in codes with one press.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/mailnook/mailnook-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/calnook.png" width="48" alt="Calnook icon"></td><td><b>Calnook</b><br>The calendars already on your phone, a month on one page.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/calnook/calnook-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/reminders.png" width="48" alt="Reminders icon"></td><td><b>Reminders</b><br>Lists of things to do, kept on the phone only.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/reminders/reminders-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/home.png" width="48" alt="Home icon"></td><td><b>Home</b><br>Lights, plugs and switches from Smart Life, Kasa and Tapo, Hue and other brands.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/home/home-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/markets.png" width="48" alt="Markets icon"></td><td><b>Markets</b><br>Prices and charts of stocks, funds, currencies and crypto, with price alerts.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/markets/markets-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/newsnook.png" width="48" alt="Newsnook icon"></td><td><b>Newsnook</b><br>News and what people say about it, in one feed.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/newsnook/newsnook-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/cover.svg" width="48" alt="Cover icon"></td><td><b>Cover</b><br>Pages of its own for the outer screen of a Galaxy Z Flip.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/cover/cover-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/watch.svg" width="48" alt="Pocket Watch icon"></td><td><b>Pocket Watch</b><br>The phone side of a home-made pocket watch. Of no use without that watch.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/watch/watch-release.apk"><b>Download</b></a></td></tr>
+<tr><td width="72"><img src="icons/agents.png" width="48" alt="Agents icon"></td><td><b>Agents</b><br>Talk to the coding agents on your computer, and see the pictures and files they make. Needs the Hub app there, which is not public.</td><td><a href="https://github.com/voidrlm/android-apps/releases/download/agents/agents-release.apk"><b>Download</b></a></td></tr>
+</table>
+
 ## Install
 
 Open a download on your phone, then open the file and press Install. If Android stops you, allow your browser to
-install apps and go back. Both apps update from their own settings.
+install apps and go back. Every app updates from its own menu or settings: press
+**Update** there. Keynook opens the download in your browser, because it has no internet of its own.
 
 | | Needs | Size |
 |---|---|---|
 | Maps | Android 9 or later, 64-bit ARM | 15 MB |
 | Keynook | Android 13 or later | 3 MB |
+| All the others | Android 9 or later | 2 to 5 MB |
 
 <sub>This repository holds the apps to download, not their source code. They are not on Google Play.</sub>
