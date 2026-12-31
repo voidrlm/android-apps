@@ -44,8 +44,8 @@ A keyboard with swipe typing that has no way to the internet.<br><br>
 ## Install
 
 Open a download on your phone, then open the file and press Install. If Android stops you, allow your browser to
-install apps and go back. Every app updates from its own menu or settings: press
-**Update** there. Keynook opens the download in your browser, because it has no internet of its own.
+install apps and go back. Every app looks for a new version when it opens and
+offers it; you can also press **Update** in its menu or settings. Keynook opens the download in your browser, because it has no internet of its own.
 
 | | Needs | Size |
 |---|---|---|
